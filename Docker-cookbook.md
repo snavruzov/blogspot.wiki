@@ -72,5 +72,13 @@ $ docker images
 $ docker rmi <image_id>
 ```
 
+## Bulk remove of Docker images
+```
+$ docker images | grep '6 hours ago' | awk '{print $3}' | xargs --no-run-if-empty docker rmi
+```
 
+## Bulk remove of Docker containers
+```
+$ docker ps --filter "status=exited" | grep '6 hours ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm
+```
 
