@@ -62,5 +62,15 @@ WARNING: login credentials saved in /path/to/home/foobar/.docker/config.json
 Login Succeeded
 ```
 
- 
+## Display Docker images
+```
+$ docker images
+```
+
+## Remove Docker image
+```
+$ docker rmi <image_id>
+```
+
+
 
