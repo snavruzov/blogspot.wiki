@@ -82,7 +82,7 @@ $ docker images | grep '6 hours ago' | awk '{print $3}' | xargs --no-run-if-empt
 $ docker ps --filter "status=exited" | grep '6 hours ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm
 ```
 ## Docker compose port exposing
-```
-By default, docker-compose run does not publish the service's ports. You can either pass the **--service-ports** option to publish the ports as they are defined in the docker-compose.yml, or use the -p option to publish all ports.
-```
+
+> By default, docker-compose run does not publish the service's ports. You can either pass the **--service-ports** option to publish the ports as they are defined in the docker-compose.yml, or use the -p option to publish all ports.
+
 
